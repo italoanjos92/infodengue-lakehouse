@@ -39,3 +39,8 @@ Landing (JSON) -> Bronze -> Silver -> Gold -> Gráficos
 ## Tecnologias
 
 Databricks Free Edition, Unity Catalog, Delta Lake, PySpark, API InfoDengue.
+
+## Resultados
+
+- O Rio de Janeiro teve um pico de dengue no início de 2024, com cerca de 16 mil casos estimados em uma semana, muito acima de 2023.
+- Curitiba teve um pico menor e mais tardio em 2024, entre março e maio, com cerca de 3 mil casos estimados por semana.
