@@ -68,7 +68,7 @@ As cinco tarefas foram executadas com sucesso nas execuções realizadas.
 
 A imagem abaixo demonstra a execução do pipeline no Databricks Jobs, com as cinco tarefas concluídas com sucesso.
 
-![Execução do Job InfoDengue](docs/jobs.png)
+![Execução do Job InfoDengue](docs/jobs.jpg)
 
 ## Notebooks
 
